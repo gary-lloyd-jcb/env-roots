@@ -10,7 +10,7 @@ module "compute" {
 
 #/*
 module "network" {
- source = "git::https://github.com/gary-lloyd-jcb/terraform-aws-module-network.git?ref=v1.0.1"
+ source = "git::https://github.com/gary-lloyd-jcb/terraform-aws-module-network.git?ref=v1.0.2"
  prefix = local.prefix
  base_tags = local.base_tags
  region = var.region
