@@ -57,7 +57,7 @@ subnet_cidrs = {
   app  = " 10.52.1.0/24"
 }
 
-vpc_cidr = "10.52.0.0/16"
+vpc_cidr = "10.52.99.0/24"
 
 # prod.tfvars
 instances = {
